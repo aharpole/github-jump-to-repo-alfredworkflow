@@ -1,0 +1,742 @@
+{
+  "WilliamLCobb/Delta": {
+    "nwo": "WilliamLCobb/Delta",
+    "url": "https://github.com/WilliamLCobb/Delta",
+    "description": ""
+  },
+  "WilliamLCobb/DeltaCore": {
+    "nwo": "WilliamLCobb/DeltaCore",
+    "url": "https://github.com/WilliamLCobb/DeltaCore",
+    "description": ""
+  },
+  "ZachieBlade/Delta": {
+    "nwo": "ZachieBlade/Delta",
+    "url": "https://github.com/ZachieBlade/Delta",
+    "description": ""
+  },
+  "aharpole/CustomSharingService": {
+    "nwo": "aharpole/CustomSharingService",
+    "url": "https://github.com/aharpole/CustomSharingService",
+    "description": "CustomSharingService"
+  },
+  "aharpole/FastLabel": {
+    "nwo": "aharpole/FastLabel",
+    "url": "https://github.com/aharpole/FastLabel",
+    "description": ""
+  },
+  "aharpole/GBA4iOS": {
+    "nwo": "aharpole/GBA4iOS",
+    "url": "https://github.com/aharpole/GBA4iOS",
+    "description": "The number one Game Boy Advance emulator for iOS is back, and has been rewritten from the ground up for iOS 7. And as always: no jailbreak required."
+  },
+  "aharpole/SCPRv4": {
+    "nwo": "aharpole/SCPRv4",
+    "url": "https://github.com/aharpole/SCPRv4",
+    "description": "KPCC on Rails"
+  },
+  "aharpole/TMacs": {
+    "nwo": "aharpole/TMacs",
+    "url": "https://github.com/aharpole/TMacs",
+    "description": "Source for Bricklayer, a recreation of a Steve Chamberlain game from the 90s"
+  },
+  "aharpole/Text.tmbundle": {
+    "nwo": "aharpole/Text.tmbundle",
+    "url": "https://github.com/aharpole/Text.tmbundle",
+    "description": "some simple TextMate commands for copying file paths and commands to run tests"
+  },
+  "aharpole/active_record_has_many_split_through": {
+    "nwo": "aharpole/active_record_has_many_split_through",
+    "url": "https://github.com/aharpole/active_record_has_many_split_through",
+    "description": "Prevent has_many :through relationships from using JOINs"
+  },
+  "aharpole/adventofcode-2019": {
+    "nwo": "aharpole/adventofcode-2019",
+    "url": "https://github.com/aharpole/adventofcode-2019",
+    "description": "My solutions to Advent of Code 2019"
+  },
+  "aharpole/advisory_repo_conflict": {
+    "nwo": "aharpole/advisory_repo_conflict",
+    "url": "https://github.com/aharpole/advisory_repo_conflict",
+    "description": ""
+  },
+  "aharpole/advisory_repo_conflict-ghsa-fh7g-ggxw-5jvj": {
+    "nwo": "aharpole/advisory_repo_conflict-ghsa-fh7g-ggxw-5jvj",
+    "url": "https://github.com/aharpole/advisory_repo_conflict-ghsa-fh7g-ggxw-5jvj",
+    "description": ""
+  },
+  "aharpole/aharpole": {
+    "nwo": "aharpole/aharpole",
+    "url": "https://github.com/aharpole/aharpole",
+    "description": "about me"
+  },
+  "aharpole/alfred-github-repos": {
+    "nwo": "aharpole/alfred-github-repos",
+    "url": "https://github.com/aharpole/alfred-github-repos",
+    "description": "Alfred workflow to quickly open your github repositories"
+  },
+  "aharpole/api-main-test": {
+    "nwo": "aharpole/api-main-test",
+    "url": "https://github.com/aharpole/api-main-test",
+    "description": ""
+  },
+  "aharpole/atom-config": {
+    "nwo": "aharpole/atom-config",
+    "url": "https://github.com/aharpole/atom-config",
+    "description": "My personal Atom configuration for syncing"
+  },
+  "aharpole/author-committer": {
+    "nwo": "aharpole/author-committer",
+    "url": "https://github.com/aharpole/author-committer",
+    "description": "trying some author/committer stuff"
+  },
+  "aharpole/bh": {
+    "nwo": "aharpole/bh",
+    "url": "https://github.com/aharpole/bh",
+    "description": "Bh · Bootstrap Helpers for Ruby"
+  },
+  "aharpole/blitz": {
+    "nwo": "aharpole/blitz",
+    "url": "https://github.com/aharpole/blitz",
+    "description": ""
+  },
+  "aharpole/broken-submodules": {
+    "nwo": "aharpole/broken-submodules",
+    "url": "https://github.com/aharpole/broken-submodules",
+    "description": ""
+  },
+  "aharpole/cdnjs": {
+    "nwo": "aharpole/cdnjs",
+    "url": "https://github.com/aharpole/cdnjs",
+    "description": "The #1 free and open source CDN built to make life easier for developers."
+  },
+  "aharpole/cgm-remote-monitor": {
+    "nwo": "aharpole/cgm-remote-monitor",
+    "url": "https://github.com/aharpole/cgm-remote-monitor",
+    "description": "nightscout web monitor"
+  },
+  "aharpole/codeowners-test": {
+    "nwo": "aharpole/codeowners-test",
+    "url": "https://github.com/aharpole/codeowners-test",
+    "description": "trying out something with a CODEOWNERS file"
+  },
+  "aharpole/commonmarker": {
+    "nwo": "aharpole/commonmarker",
+    "url": "https://github.com/aharpole/commonmarker",
+    "description": "Ruby wrapper for libcmark (CommonMark parser)"
+  },
+  "aharpole/conred": {
+    "nwo": "aharpole/conred",
+    "url": "https://github.com/aharpole/conred",
+    "description": "Embed your videos with ease"
+  },
+  "aharpole/copy-as-rtf-tmbundle": {
+    "nwo": "aharpole/copy-as-rtf-tmbundle",
+    "url": "https://github.com/aharpole/copy-as-rtf-tmbundle",
+    "description": "Copy as RTF - a TextMate bundle to make copying syntax highlighted text into Keynote, etc easy peasy"
+  },
+  "aharpole/copy-github-url.tmbundle": {
+    "nwo": "aharpole/copy-github-url.tmbundle",
+    "url": "https://github.com/aharpole/copy-github-url.tmbundle",
+    "description": "TextMate 2 bundle to copy a GitHub URL to the line of code your caret is on"
+  },
+  "aharpole/creation": {
+    "nwo": "aharpole/creation",
+    "url": "https://github.com/aharpole/creation",
+    "description": ""
+  },
+  "aharpole/delete_me": {
+    "nwo": "aharpole/delete_me",
+    "url": "https://github.com/aharpole/delete_me",
+    "description": "just gonna delete this"
+  },
+  "aharpole/elephant": {
+    "nwo": "aharpole/elephant",
+    "url": "https://github.com/aharpole/elephant",
+    "description": "gonna try a branch rename thing"
+  },
+  "aharpole/elliot": {
+    "nwo": "aharpole/elliot",
+    "url": "https://github.com/aharpole/elliot",
+    "description": ""
+  },
+  "aharpole/elliott": {
+    "nwo": "aharpole/elliott",
+    "url": "https://github.com/aharpole/elliott",
+    "description": ""
+  },
+  "aharpole/executable_template": {
+    "nwo": "aharpole/executable_template",
+    "url": "https://github.com/aharpole/executable_template",
+    "description": "testing out making a template repo with executable files in it"
+  },
+  "aharpole/external_submodule_test": {
+    "nwo": "aharpole/external_submodule_test",
+    "url": "https://github.com/aharpole/external_submodule_test",
+    "description": ""
+  },
+  "aharpole/fomantic-ui-vue": {
+    "nwo": "aharpole/fomantic-ui-vue",
+    "url": "https://github.com/aharpole/fomantic-ui-vue",
+    "description": ""
+  },
+  "aharpole/fork-me": {
+    "nwo": "aharpole/fork-me",
+    "url": "https://github.com/aharpole/fork-me",
+    "description": "trying this out"
+  },
+  "aharpole/forking-branch-rename-prs": {
+    "nwo": "aharpole/forking-branch-rename-prs",
+    "url": "https://github.com/aharpole/forking-branch-rename-prs",
+    "description": "i'm futzing around with PRs with branch renames."
+  },
+  "aharpole/fresca": {
+    "nwo": "aharpole/fresca",
+    "url": "https://github.com/aharpole/fresca",
+    "description": ""
+  },
+  "aharpole/from-aharptestorg-template": {
+    "nwo": "aharpole/from-aharptestorg-template",
+    "url": "https://github.com/aharpole/from-aharptestorg-template",
+    "description": ""
+  },
+  "aharpole/from_carttemplate": {
+    "nwo": "aharpole/from_carttemplate",
+    "url": "https://github.com/aharpole/from_carttemplate",
+    "description": ""
+  },
+  "aharpole/from_template": {
+    "nwo": "aharpole/from_template",
+    "url": "https://github.com/aharpole/from_template",
+    "description": ""
+  },
+  "aharpole/github-fido-workflow": {
+    "nwo": "aharpole/github-fido-workflow",
+    "url": "https://github.com/aharpole/github-fido-workflow",
+    "description": "An Alfred workflow to automate opening the FIDO challenge URL in Terminal"
+  },
+  "aharpole/gitignore-test": {
+    "nwo": "aharpole/gitignore-test",
+    "url": "https://github.com/aharpole/gitignore-test",
+    "description": ""
+  },
+  "aharpole/guru": {
+    "nwo": "aharpole/guru",
+    "url": "https://github.com/aharpole/guru",
+    "description": ""
+  },
+  "aharpole/heroku-buildpack-cli": {
+    "nwo": "aharpole/heroku-buildpack-cli",
+    "url": "https://github.com/aharpole/heroku-buildpack-cli",
+    "description": ""
+  },
+  "aharpole/heroku-buildpack-ruby": {
+    "nwo": "aharpole/heroku-buildpack-ruby",
+    "url": "https://github.com/aharpole/heroku-buildpack-ruby",
+    "description": "Heroku's Ruby Buildpack"
+  },
+  "aharpole/illuminati": {
+    "nwo": "aharpole/illuminati",
+    "url": "https://github.com/aharpole/illuminati",
+    "description": ""
+  },
+  "aharpole/img-resize": {
+    "nwo": "aharpole/img-resize",
+    "url": "https://github.com/aharpole/img-resize",
+    "description": "trying out what a PR looks like when I resize a binary blob"
+  },
+  "aharpole/initial_commit": {
+    "nwo": "aharpole/initial_commit",
+    "url": "https://github.com/aharpole/initial_commit",
+    "description": "testing something"
+  },
+  "aharpole/innocuous": {
+    "nwo": "aharpole/innocuous",
+    "url": "https://github.com/aharpole/innocuous",
+    "description": "an innocuous repo with a release"
+  },
+  "aharpole/inquirator": {
+    "nwo": "aharpole/inquirator",
+    "url": "https://github.com/aharpole/inquirator",
+    "description": "Tool for managers to get timely feedback from their team."
+  },
+  "aharpole/koraboreta": {
+    "nwo": "aharpole/koraboreta",
+    "url": "https://github.com/aharpole/koraboreta",
+    "description": "An app that lets you manage Heroku app collaborators the easy way"
+  },
+  "aharpole/la_adventures": {
+    "nwo": "aharpole/la_adventures",
+    "url": "https://github.com/aharpole/la_adventures",
+    "description": "My LA bucket list (Rails Girls project)"
+  },
+  "aharpole/label_test": {
+    "nwo": "aharpole/label_test",
+    "url": "https://github.com/aharpole/label_test",
+    "description": ""
+  },
+  "aharpole/lego-octodesk": {
+    "nwo": "aharpole/lego-octodesk",
+    "url": "https://github.com/aharpole/lego-octodesk",
+    "description": "Recreation of promotional Lego set from 2021 GitHub Summit"
+  },
+  "aharpole/lfs-test": {
+    "nwo": "aharpole/lfs-test",
+    "url": "https://github.com/aharpole/lfs-test",
+    "description": "testing LFS out quick"
+  },
+  "aharpole/make-a-fork-of-me": {
+    "nwo": "aharpole/make-a-fork-of-me",
+    "url": "https://github.com/aharpole/make-a-fork-of-me",
+    "description": ""
+  },
+  "aharpole/making_repos": {
+    "nwo": "aharpole/making_repos",
+    "url": "https://github.com/aharpole/making_repos",
+    "description": ""
+  },
+  "aharpole/map_of_rings": {
+    "nwo": "aharpole/map_of_rings",
+    "url": "https://github.com/aharpole/map_of_rings",
+    "description": "Little toy app for seeing a map of all the Ring devices installed"
+  },
+  "aharpole/mastodon": {
+    "nwo": "aharpole/mastodon",
+    "url": "https://github.com/aharpole/mastodon",
+    "description": "Your self-hosted, globally interconnected microblogging community"
+  },
+  "aharpole/milestone-project-1": {
+    "nwo": "aharpole/milestone-project-1",
+    "url": "https://github.com/aharpole/milestone-project-1",
+    "description": "This is the repository for my first milestone project."
+  },
+  "aharpole/molly-parse-and-post": {
+    "nwo": "aharpole/molly-parse-and-post",
+    "url": "https://github.com/aharpole/molly-parse-and-post",
+    "description": "A copy of the parse and post exercise for Molly's mock interview"
+  },
+  "aharpole/not-private": {
+    "nwo": "aharpole/not-private",
+    "url": "https://github.com/aharpole/not-private",
+    "description": ""
+  },
+  "aharpole/number1": {
+    "nwo": "aharpole/number1",
+    "url": "https://github.com/aharpole/number1",
+    "description": "trying to make a repo with a number in the name"
+  },
+  "aharpole/nushell": {
+    "nwo": "aharpole/nushell",
+    "url": "https://github.com/aharpole/nushell",
+    "description": "A modern shell written in Rust"
+  },
+  "aharpole/open_government": {
+    "nwo": "aharpole/open_government",
+    "url": "https://github.com/aharpole/open_government",
+    "description": "Open Government, released as part of #PDFtribute"
+  },
+  "aharpole/p5.js": {
+    "nwo": "aharpole/p5.js",
+    "url": "https://github.com/aharpole/p5.js",
+    "description": "p5.js is a JS client-side library for creating graphic and interactive experiences, based on the core principles of Processing. http://twitter.com/p5xjs —"
+  },
+  "aharpole/peek-rblineprof": {
+    "nwo": "aharpole/peek-rblineprof",
+    "url": "https://github.com/aharpole/peek-rblineprof",
+    "description": "Peek into how much each line of your Rails application takes throughout a request."
+  },
+  "aharpole/playing_with_releases": {
+    "nwo": "aharpole/playing_with_releases",
+    "url": "https://github.com/aharpole/playing_with_releases",
+    "description": "in which I play with releases"
+  },
+  "aharpole/poignant-guide": {
+    "nwo": "aharpole/poignant-guide",
+    "url": "https://github.com/aharpole/poignant-guide",
+    "description": "Why's Poignant Guide to Ruby"
+  },
+  "aharpole/protected-branch-pr": {
+    "nwo": "aharpole/protected-branch-pr",
+    "url": "https://github.com/aharpole/protected-branch-pr",
+    "description": ""
+  },
+  "aharpole/protected_branch_playground": {
+    "nwo": "aharpole/protected_branch_playground",
+    "url": "https://github.com/aharpole/protected_branch_playground",
+    "description": "in which I play with protected branches"
+  },
+  "aharpole/qs": {
+    "nwo": "aharpole/qs",
+    "url": "https://github.com/aharpole/qs",
+    "description": "A querystring parser with nesting support"
+  },
+  "aharpole/rails": {
+    "nwo": "aharpole/rails",
+    "url": "https://github.com/aharpole/rails",
+    "description": "Ruby on Rails"
+  },
+  "aharpole/receipts": {
+    "nwo": "aharpole/receipts",
+    "url": "https://github.com/aharpole/receipts",
+    "description": "Bookmark tweets so you always show up with the receipts."
+  },
+  "aharpole/refs-teset": {
+    "nwo": "aharpole/refs-teset",
+    "url": "https://github.com/aharpole/refs-teset",
+    "description": ""
+  },
+  "aharpole/renaming": {
+    "nwo": "aharpole/renaming",
+    "url": "https://github.com/aharpole/renaming",
+    "description": "Guidance for changing the default branch name for GitHub repositories"
+  },
+  "aharpole/repo-1803925": {
+    "nwo": "aharpole/repo-1803925",
+    "url": "https://github.com/aharpole/repo-1803925",
+    "description": "This is: repo-1803925, it's a private repo. You can look at the hooks: https://smee.io/Oc1zEEaJFJdR6pOC if that helps."
+  },
+  "aharpole/repro-pr-tree-view-performance-issue": {
+    "nwo": "aharpole/repro-pr-tree-view-performance-issue",
+    "url": "https://github.com/aharpole/repro-pr-tree-view-performance-issue",
+    "description": ""
+  },
+  "aharpole/requestbin": {
+    "nwo": "aharpole/requestbin",
+    "url": "https://github.com/aharpole/requestbin",
+    "description": "Inspect HTTP requests. Debug webhooks. Originally created by @progrium."
+  },
+  "aharpole/rest-repo": {
+    "nwo": "aharpole/rest-repo",
+    "url": "https://github.com/aharpole/rest-repo",
+    "description": ""
+  },
+  "aharpole/resume": {
+    "nwo": "aharpole/resume",
+    "url": "https://github.com/aharpole/resume",
+    "description": "my resume made using rezy"
+  },
+  "aharpole/rsstube": {
+    "nwo": "aharpole/rsstube",
+    "url": "https://github.com/aharpole/rsstube",
+    "description": "Ever wish YouTube provided RSS feeds of your favorite channels' uploads? They probably won't, but this thing does."
+  },
+  "aharpole/rst-cheatsheet": {
+    "nwo": "aharpole/rst-cheatsheet",
+    "url": "https://github.com/aharpole/rst-cheatsheet",
+    "description": "A two-page cheatsheet for restructured text"
+  },
+  "aharpole/ruby": {
+    "nwo": "aharpole/ruby",
+    "url": "https://github.com/aharpole/ruby",
+    "description": "The Ruby Programming Language"
+  },
+  "aharpole/simple-server": {
+    "nwo": "aharpole/simple-server",
+    "url": "https://github.com/aharpole/simple-server",
+    "description": "It's simple!"
+  },
+  "aharpole/squash-commit-test": {
+    "nwo": "aharpole/squash-commit-test",
+    "url": "https://github.com/aharpole/squash-commit-test",
+    "description": "trying something with squash commits."
+  },
+  "aharpole/status-checks": {
+    "nwo": "aharpole/status-checks",
+    "url": "https://github.com/aharpole/status-checks",
+    "description": "in which i play around with a couple status check things"
+  },
+  "aharpole/sudoku_kata": {
+    "nwo": "aharpole/sudoku_kata",
+    "url": "https://github.com/aharpole/sudoku_kata",
+    "description": "A little Sudoku solver"
+  },
+  "aharpole/suggested-change-spacing-test": {
+    "nwo": "aharpole/suggested-change-spacing-test",
+    "url": "https://github.com/aharpole/suggested-change-spacing-test",
+    "description": ""
+  },
+  "aharpole/svg-no-lfs": {
+    "nwo": "aharpole/svg-no-lfs",
+    "url": "https://github.com/aharpole/svg-no-lfs",
+    "description": ""
+  },
+  "aharpole/svg_lfs": {
+    "nwo": "aharpole/svg_lfs",
+    "url": "https://github.com/aharpole/svg_lfs",
+    "description": ""
+  },
+  "aharpole/t-max-classic": {
+    "nwo": "aharpole/t-max-classic",
+    "url": "https://github.com/aharpole/t-max-classic",
+    "description": "the original t-max source"
+  },
+  "aharpole/test-build-finder": {
+    "nwo": "aharpole/test-build-finder",
+    "url": "https://github.com/aharpole/test-build-finder",
+    "description": ""
+  },
+  "aharpole/test_auto_merge": {
+    "nwo": "aharpole/test_auto_merge",
+    "url": "https://github.com/aharpole/test_auto_merge",
+    "description": "testing an issue with automatically merging things"
+  },
+  "aharpole/tetris_max_classic": {
+    "nwo": "aharpole/tetris_max_classic",
+    "url": "https://github.com/aharpole/tetris_max_classic",
+    "description": "The Tetris Max 2.4 source code"
+  },
+  "aharpole/transfer_me": {
+    "nwo": "aharpole/transfer_me",
+    "url": "https://github.com/aharpole/transfer_me",
+    "description": "testing out moving a repo elsewhere"
+  },
+  "aharpole/tree-redirect-test": {
+    "nwo": "aharpole/tree-redirect-test",
+    "url": "https://github.com/aharpole/tree-redirect-test",
+    "description": ""
+  },
+  "aharpole/try-branch-rename": {
+    "nwo": "aharpole/try-branch-rename",
+    "url": "https://github.com/aharpole/try-branch-rename",
+    "description": ""
+  },
+  "aharpole/unsubscribe_projects": {
+    "nwo": "aharpole/unsubscribe_projects",
+    "url": "https://github.com/aharpole/unsubscribe_projects",
+    "description": ""
+  },
+  "aharpole/whisper": {
+    "nwo": "aharpole/whisper",
+    "url": "https://github.com/aharpole/whisper",
+    "description": "An anonymous way to solicit and offer feedback about how we're doing"
+  },
+  "aharpole/youtoot": {
+    "nwo": "aharpole/youtoot",
+    "url": "https://github.com/aharpole/youtoot",
+    "description": "Allows you to put a link to a single site in a YouTube banner and get a dynamic tweet to the video's link"
+  },
+  "calhounio/awd-claude": {
+    "nwo": "calhounio/awd-claude",
+    "url": "https://github.com/calhounio/awd-claude",
+    "description": ""
+  },
+  "calhounio/awd-source": {
+    "nwo": "calhounio/awd-source",
+    "url": "https://github.com/calhounio/awd-source",
+    "description": ""
+  },
+  "calhounio/bento": {
+    "nwo": "calhounio/bento",
+    "url": "https://github.com/calhounio/bento",
+    "description": ""
+  },
+  "calhounio/bloggo": {
+    "nwo": "calhounio/bloggo",
+    "url": "https://github.com/calhounio/bloggo",
+    "description": ""
+  },
+  "calhounio/bloggo_mar": {
+    "nwo": "calhounio/bloggo_mar",
+    "url": "https://github.com/calhounio/bloggo_mar",
+    "description": ""
+  },
+  "calhounio/bloggo_v2": {
+    "nwo": "calhounio/bloggo_v2",
+    "url": "https://github.com/calhounio/bloggo_v2",
+    "description": ""
+  },
+  "calhounio/bookit": {
+    "nwo": "calhounio/bookit",
+    "url": "https://github.com/calhounio/bookit",
+    "description": ""
+  },
+  "calhounio/courses.calhoun.io": {
+    "nwo": "calhounio/courses.calhoun.io",
+    "url": "https://github.com/calhounio/courses.calhoun.io",
+    "description": ""
+  },
+  "calhounio/courses.usegolang.com": {
+    "nwo": "calhounio/courses.usegolang.com",
+    "url": "https://github.com/calhounio/courses.usegolang.com",
+    "description": ""
+  },
+  "calhounio/gophercises-v2": {
+    "nwo": "calhounio/gophercises-v2",
+    "url": "https://github.com/calhounio/gophercises-v2",
+    "description": ""
+  },
+  "calhounio/lenslocked": {
+    "nwo": "calhounio/lenslocked",
+    "url": "https://github.com/calhounio/lenslocked",
+    "description": ""
+  },
+  "calhounio/lenslocked-casts": {
+    "nwo": "calhounio/lenslocked-casts",
+    "url": "https://github.com/calhounio/lenslocked-casts",
+    "description": "Code repository for the photo sharing app built in Web Development with Go"
+  },
+  "calhounio/marketing": {
+    "nwo": "calhounio/marketing",
+    "url": "https://github.com/calhounio/marketing",
+    "description": ""
+  },
+  "calhounio/notes": {
+    "nwo": "calhounio/notes",
+    "url": "https://github.com/calhounio/notes",
+    "description": ""
+  },
+  "calhounio/sales.calhoun.io": {
+    "nwo": "calhounio/sales.calhoun.io",
+    "url": "https://github.com/calhounio/sales.calhoun.io",
+    "description": ""
+  },
+  "calhounio/temp": {
+    "nwo": "calhounio/temp",
+    "url": "https://github.com/calhounio/temp",
+    "description": ""
+  },
+  "calhounio/todo": {
+    "nwo": "calhounio/todo",
+    "url": "https://github.com/calhounio/todo",
+    "description": ""
+  },
+  "calhounio/twg-src": {
+    "nwo": "calhounio/twg-src",
+    "url": "https://github.com/calhounio/twg-src",
+    "description": ""
+  },
+  "calhounio/wdwg-source": {
+    "nwo": "calhounio/wdwg-source",
+    "url": "https://github.com/calhounio/wdwg-source",
+    "description": ""
+  },
+  "chrisreddington/merge-queue-testing": {
+    "nwo": "chrisreddington/merge-queue-testing",
+    "url": "https://github.com/chrisreddington/merge-queue-testing",
+    "description": "Testing repo. See instructions at https://github.com/willsmythe/merge-queue-testing/tree/demo-setup"
+  },
+  "comeout/comeout.github.io": {
+    "nwo": "comeout/comeout.github.io",
+    "url": "https://github.com/comeout/comeout.github.io",
+    "description": ""
+  },
+  "deskrabbits/forking-branch-rename-prs": {
+    "nwo": "deskrabbits/forking-branch-rename-prs",
+    "url": "https://github.com/deskrabbits/forking-branch-rename-prs",
+    "description": "i'm futzing around with PRs with branch renames."
+  },
+  "deskrabbits/protectora": {
+    "nwo": "deskrabbits/protectora",
+    "url": "https://github.com/deskrabbits/protectora",
+    "description": ""
+  },
+  "deskrabbits/test-fork-revert-pr": {
+    "nwo": "deskrabbits/test-fork-revert-pr",
+    "url": "https://github.com/deskrabbits/test-fork-revert-pr",
+    "description": ""
+  },
+  "evil-aharpole/invite-aharpole": {
+    "nwo": "evil-aharpole/invite-aharpole",
+    "url": "https://github.com/evil-aharpole/invite-aharpole",
+    "description": "something I'll give aharpole access to"
+  },
+  "githubcustomers/LinkedIn": {
+    "nwo": "githubcustomers/LinkedIn",
+    "url": "https://github.com/githubcustomers/LinkedIn",
+    "description": "Collaboration between LinkedIn and GitHub"
+  },
+  "iolsen-free-org/private-test1": {
+    "nwo": "iolsen-free-org/private-test1",
+    "url": "https://github.com/iolsen-free-org/private-test1",
+    "description": "Project Munich test repo"
+  },
+  "mclark-test-org/hermes": {
+    "nwo": "mclark-test-org/hermes",
+    "url": "https://github.com/mclark-test-org/hermes",
+    "description": "Hermes is a small and lightweight JavaScript engine optimized for running React Native on Android."
+  },
+  "mclark-test-org/protected-branch-test": {
+    "nwo": "mclark-test-org/protected-branch-test",
+    "url": "https://github.com/mclark-test-org/protected-branch-test",
+    "description": ""
+  },
+  "mclark-test-org/public-lol": {
+    "nwo": "mclark-test-org/public-lol",
+    "url": "https://github.com/mclark-test-org/public-lol",
+    "description": ""
+  },
+  "mclark-test-org/rails": {
+    "nwo": "mclark-test-org/rails",
+    "url": "https://github.com/mclark-test-org/rails",
+    "description": "Ruby on Rails"
+  },
+  "mclark-test-org/santa": {
+    "nwo": "mclark-test-org/santa",
+    "url": "https://github.com/mclark-test-org/santa",
+    "description": ""
+  },
+  "mclark-test-org/scratch": {
+    "nwo": "mclark-test-org/scratch",
+    "url": "https://github.com/mclark-test-org/scratch",
+    "description": "Test Repo"
+  },
+  "mclark-test-org/test": {
+    "nwo": "mclark-test-org/test",
+    "url": "https://github.com/mclark-test-org/test",
+    "description": ""
+  },
+  "nickborromeo/audit-log-testing": {
+    "nwo": "nickborromeo/audit-log-testing",
+    "url": "https://github.com/nickborromeo/audit-log-testing",
+    "description": ""
+  },
+  "rileytestut/Delta": {
+    "nwo": "rileytestut/Delta",
+    "url": "https://github.com/rileytestut/Delta",
+    "description": "Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices."
+  },
+  "stakes/mixxy": {
+    "nwo": "stakes/mixxy",
+    "url": "https://github.com/stakes/mixxy",
+    "description": "#hackhollywood"
+  },
+  "suzzee/fatkid": {
+    "nwo": "suzzee/fatkid",
+    "url": "https://github.com/suzzee/fatkid",
+    "description": ""
+  },
+  "suzzee/formicatejs": {
+    "nwo": "suzzee/formicatejs",
+    "url": "https://github.com/suzzee/formicatejs",
+    "description": "formicateJS"
+  },
+  "talum/public-bugs": {
+    "nwo": "talum/public-bugs",
+    "url": "https://github.com/talum/public-bugs",
+    "description": ""
+  },
+  "tomatesoup/merge-queue-testing": {
+    "nwo": "tomatesoup/merge-queue-testing",
+    "url": "https://github.com/tomatesoup/merge-queue-testing",
+    "description": "Testing repo. See instructions at https://github.com/willsmythe/merge-queue-testing/tree/demo-setup"
+  },
+  "tomatesoup/test": {
+    "nwo": "tomatesoup/test",
+    "url": "https://github.com/tomatesoup/test",
+    "description": "Private repo for testing dotcom"
+  },
+  "wiseemily88/merge-queue-testing2": {
+    "nwo": "wiseemily88/merge-queue-testing2",
+    "url": "https://github.com/wiseemily88/merge-queue-testing2",
+    "description": "Testing repo. See instructions at https://github.com/willsmythe/merge-queue-testing/tree/demo-setup"
+  },
+  "zachsimone/Delta": {
+    "nwo": "zachsimone/Delta",
+    "url": "https://github.com/zachsimone/Delta",
+    "description": ""
+  },
+  "zakd/zIsland": {
+    "nwo": "zakd/zIsland",
+    "url": "https://github.com/zakd/zIsland",
+    "description": "a wonderful website"
+  }
+}

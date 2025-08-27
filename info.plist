@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.deskrabbits.gh-jump-to-repo</string>
+	<key>category</key>
+	<string>Productivity</string>
+	<key>connections</key>
+	<dict>
+		<key>2D4CC257-1A38-4C85-A4C9-FE0363B7B3DF</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>1BDECF96-C812-4282-8650-07BC770DE501</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>90972B21-F844-468C-A066-B0AF44B900D9</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>F522ADD7-AF3C-429A-92AD-D9AF329D4A0E</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>92207D4E-54E7-46B6-8AC0-372A12FE7EAD</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>F522ADD7-AF3C-429A-92AD-D9AF329D4A0E</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Aaron Harpole</string>
+	<key>description</key>
+	<string>Search and open your GitHub repositories with lightning speed</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>GitHub Jump to Repo</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>0</integer>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>keyword</key>
+				<string>gh</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Searching</string>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>script_filter</string>
+				<key>subtext</key>
+				<string>Jump to a specific GitHub repo you have access to</string>
+				<key>title</key>
+				<string>jump to repo</string>
+				<key>type</key>
+				<integer>8</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>2D4CC257-1A38-4C85-A4C9-FE0363B7B3DF</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>skipqueryencode</key>
+				<false/>
+				<key>skipvarencode</key>
+				<false/>
+				<key>spaces</key>
+				<string></string>
+				<key>url</key>
+				<string></string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>1BDECF96-C812-4282-8650-07BC770DE501</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>keyword</key>
+				<string>gh-update</string>
+				<key>subtext</key>
+				<string>Reloads your GitHub repositories</string>
+				<key>text</key>
+				<string>Update GitHub repos</string>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>90972B21-F844-468C-A066-B0AF44B900D9</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>query=$1
+
+./fetch_repos &amp;&amp; osascript -e 'display notification "successfully downloaded list of GitHub repos" with title "Repos downloaded"'</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>F522ADD7-AF3C-429A-92AD-D9AF329D4A0E</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>availableviaurlhandler</key>
+				<true/>
+				<key>triggerid</key>
+				<string>update</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.external</string>
+			<key>uid</key>
+			<string>92207D4E-54E7-46B6-8AC0-372A12FE7EAD</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string># Jump to GitHub Repo
+
+This workflow allows you to quickly search through the GitHub repos you have access to.
+
+It's lightning fast becuase it doesn't make search requests to the GitHub API. Instead, it downloads a full list of all of your repositories, saving them to a JSON file. 
+
+## Usage
+
+- `gh &lt;query&gt;` Search the repository by name. Hit Return to open the repo, Tab to see other options
+- `gh-update` Downloads a current list of the repositories you have access to
+
+## Setup
+
+Set environment variables EXCLUDE_ORGS and GITHUB_PAT. EXCLUDE_ORGS is a comma-separated list of GitHub organizations you are a member of, but don't want to see the repositories for in your search results.
+
+Your GITHUB_PAT needs to be a personal access token with repo and org:read scopes
+
+## Updating the repo list
+
+This workflow is super fast becuase it searches your repos from a JSON file on your computer. You need to periodically update this file using the `gh-update` command in Alfred.
+
+I recommend having this command automatically run periodically so that your repo list is up to date.
+
+You can run this command automatically on a schedule using a cron job or launchd service, or an app like Hazel.
+
+`alfred://runtrigger/com.deskrabbits.gh-jump-to-repo/update/`</string>
+	<key>uidata</key>
+	<dict>
+		<key>1BDECF96-C812-4282-8650-07BC770DE501</key>
+		<dict>
+			<key>xpos</key>
+			<real>335</real>
+			<key>ypos</key>
+			<real>15</real>
+		</dict>
+		<key>2D4CC257-1A38-4C85-A4C9-FE0363B7B3DF</key>
+		<dict>
+			<key>xpos</key>
+			<real>150</real>
+			<key>ypos</key>
+			<real>15</real>
+		</dict>
+		<key>90972B21-F844-468C-A066-B0AF44B900D9</key>
+		<dict>
+			<key>xpos</key>
+			<real>150</real>
+			<key>ypos</key>
+			<real>235</real>
+		</dict>
+		<key>92207D4E-54E7-46B6-8AC0-372A12FE7EAD</key>
+		<dict>
+			<key>xpos</key>
+			<real>130</real>
+			<key>ypos</key>
+			<real>350</real>
+		</dict>
+		<key>F522ADD7-AF3C-429A-92AD-D9AF329D4A0E</key>
+		<dict>
+			<key>xpos</key>
+			<real>405</real>
+			<key>ypos</key>
+			<real>240</real>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array/>
+	<key>variables</key>
+	<dict>
+		<key>EXCLUDE_ORGS</key>
+		<string></string>
+		<key>GITHUB_PAT</key>
+		<string></string>
+	</dict>
+	<key>variablesdontexport</key>
+	<array>
+		<string>EXCLUDE_ORGS</string>
+		<string>GITHUB_PAT</string>
+	</array>
+	<key>version</key>
+	<string>1.0</string>
+	<key>webaddress</key>
+	<string>https://github.com/aharpole/github-jump-to-repo-alfredworkflow</string>
+</dict>
+</plist>
