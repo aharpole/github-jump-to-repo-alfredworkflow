@@ -74,7 +74,7 @@
 				<key>escaping</key>
 				<integer>0</integer>
 				<key>keyword</key>
-				<string>gh</string>
+				<string>{var:searchKeyword}</string>
 				<key>queuedelaycustom</key>
 				<integer>3</integer>
 				<key>queuedelayimmediatelyinitially</key>
@@ -134,7 +134,7 @@
 				<key>argumenttype</key>
 				<integer>2</integer>
 				<key>keyword</key>
-				<string>gh-update</string>
+				<string>{var:updateKeyword}</string>
 				<key>subtext</key>
 				<string>Reloads your GitHub repositories</string>
 				<key>text</key>
@@ -193,6 +193,10 @@
 	<key>readme</key>
 	<string># Jump to GitHub Repo
 
+![screenshot](screenshot-gh.png)
+
+![screenshot of details](screenshot-detail.png)
+
 This workflow allows you to quickly search through the GitHub repos you have access to.
 
 It's lightning fast becuase it doesn't make search requests to the GitHub API. Instead, it downloads a full list of all of your repositories, saving them to a JSON file. 
@@ -204,9 +208,7 @@ It's lightning fast becuase it doesn't make search requests to the GitHub API. I
 
 ## Setup
 
-Set environment variables EXCLUDE_ORGS and GITHUB_PAT. EXCLUDE_ORGS is a comma-separated list of GitHub organizations you are a member of, but don't want to see the repositories for in your search results.
-
-Your GITHUB_PAT needs to be a personal access token with repo and org:read scopes
+This workflow has some required configuration variables; be sure to configure them using Configure Workflow.
 
 ## Updating the repo list
 
@@ -256,21 +258,96 @@ You can run this command automatically on a schedule using a cron job or launchd
 		</dict>
 	</dict>
 	<key>userconfigurationconfig</key>
-	<array/>
-	<key>variables</key>
-	<dict>
-		<key>EXCLUDE_ORGS</key>
-		<string></string>
-		<key>GITHUB_PAT</key>
-		<string></string>
-	</dict>
-	<key>variablesdontexport</key>
 	<array>
-		<string>EXCLUDE_ORGS</string>
-		<string>GITHUB_PAT</string>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>gh</string>
+				<key>placeholder</key>
+				<string>gh</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>the keyword to use to search repos</string>
+			<key>label</key>
+			<string>Search keyword</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>searchKeyword</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>gh-update</string>
+				<key>placeholder</key>
+				<string>gh-update</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>keyword for updating your local JSON cache of repositories</string>
+			<key>label</key>
+			<string>Update keyword</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>updateKeyword</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>a comma-separated list of GitHub organizations you're a member of that you don't want included in your search results</string>
+			<key>label</key>
+			<string>Exclude Orgs</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>excludeOrgs</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>a GitHub Personal Access Token with access to your account. Grant it `repo` and `org:read` scopes. You can create yourself a PAT at https://github.com/settings/tokens</string>
+			<key>label</key>
+			<string>Personal Access Token</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>githubPAT</string>
+		</dict>
 	</array>
+	<key>variablesdontexport</key>
+	<array/>
 	<key>version</key>
-	<string>1.0</string>
+	<string>1.1</string>
 	<key>webaddress</key>
 	<string>https://github.com/aharpole/github-jump-to-repo-alfredworkflow</string>
 </dict>

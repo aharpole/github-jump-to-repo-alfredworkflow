@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"os"
+	"path/filepath"
 	"strings"
 
 	"golang.org/x/exp/maps"
@@ -35,10 +36,19 @@ type alfredResults struct {
 func main() {
 	args := os.Args[1:]
 	query := strings.Join(args, " ")
-	// open the JSON file at repos.json
-	file, err := os.ReadFile("repos.json")
+
+	// Build the path to repos.json inside Alfred's workflow data dir
+	dataDir := os.Getenv("alfred_workflow_data")
+	if dataDir == "" {
+		fmt.Fprintln(os.Stderr, "alfred_workflow_data environment variable is not set")
+		os.Exit(1)
+	}
+	filePath := filepath.Join(dataDir, "repos.json")
+
+	// open the JSON file at that path
+	file, err := os.ReadFile(filePath)
 	if err != nil {
-		fmt.Println(err)
+		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}
 

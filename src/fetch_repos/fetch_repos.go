@@ -4,12 +4,12 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"log"
-	"os"
-	"strings"
-
 	"github.com/google/go-github/v48/github"
 	"golang.org/x/oauth2"
+	"log"
+	"os"
+	"path/filepath"
+	"strings"
 )
 
 type repoData struct {
@@ -20,7 +20,7 @@ type repoData struct {
 
 func main() {
 	fmt.Println("starting...")
-	pat := os.Getenv("GITHUB_PAT")
+	pat := os.Getenv("githubPAT")
 	ctx := context.Background()
 	ts := oauth2.StaticTokenSource(
 		&oauth2.Token{AccessToken: pat},
@@ -115,8 +115,7 @@ func getOrgNames(client *github.Client, ctx context.Context) []string {
 		}
 		opt.Page = resp.NextPage
 	}
-	// remove the orgs that are in the EXCLUDE_ORGS env var
-	excludeOrgs := os.Getenv("EXCLUDE_ORGS")
+	excludeOrgs := os.Getenv("excludeOrgs")
 	if excludeOrgs != "" {
 		excludeOrgsList := strings.Split(excludeOrgs, ",")
 		for _, excludeOrg := range excludeOrgsList {
@@ -139,7 +138,19 @@ func generateRepoJSONData(repos []repoData) map[string]repoData {
 }
 
 func writeFile(repoData map[string]repoData) {
-	file, err := os.Create("repos.json")
+	dataDir := os.Getenv("alfred_workflow_data")
+	if dataDir == "" {
+		log.Fatal("alfred_workflow_data environment variable is not set")
+	}
+
+	// Ensure the directory exists
+	err := os.MkdirAll(dataDir, 0755)
+	if err != nil {
+		log.Fatal(err)
+	}
+
+	filePath := filepath.Join(dataDir, "repos.json")
+	file, err := os.Create(filePath)
 	if err != nil {
 		log.Fatal(err)
 	}
